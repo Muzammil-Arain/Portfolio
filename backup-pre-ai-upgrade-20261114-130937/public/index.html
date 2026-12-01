@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Prevent theme flash: apply saved/system theme before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+
+  <title>Muhammad Muzammil | React Native Developer</title>
+  <meta name="description" content="React Native Developer with 5 years of experience building scalable Android and iOS apps. Firebase, REST APIs, Stripe, and SDK integrations. Based in Karachi, Pakistan." />
+  <meta name="author" content="Muhammad Muzammil" />
+  <meta name="theme-color" content="#080D18" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammad Muzammil | React Native Developer" />
+  <meta property="og:description" content="React Native Developer with 5 years of experience building scalable Android and iOS apps." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <meta property="og:url" content="https://muzammilreact-ecce8.web.app/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammad Muzammil | React Native Developer" />
+  <meta name="twitter:description" content="Building powerful mobile experiences with React Native." />
+  <meta name="twitter:image" content="assets/images/profile.jpg" />
+
+  <link rel="icon" href="assets/icons/favicon.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" href="assets/images/profile.jpg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="nav__logo" id="nav-logo">Muzammil</a>
+
+      <div class="nav-overlay" id="nav-overlay" hidden></div>
+
+      <div class="nav__menu" id="nav-menu">
+        <button class="nav__close" id="nav-close" type="button" aria-label="Close menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+        <ul class="nav__list">
+          <li><a class="nav__link is-active" href="#home">Home</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary nav__mobile-cta" href="#contact">Hire Me</a>
+      </div>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          <svg class="icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 14.3A9 9 0 1 1 9.7 3a7 7 0 0 0 11.3 11.3z"/></svg>
+          <svg class="icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" hidden><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <a class="btn btn--primary nav__cta" href="#contact">Hire Me</a>
+        <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section" id="home" aria-label="Introduction">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__eyebrow" id="hero-availability">
+            <span class="hero__status-dot" aria-hidden="true"></span>
+            <span id="availability-text">Available for freelance &amp; full-time opportunities</span>
+          </div>
+          <h1 class="hero__title">Hi, I'm <span id="hero-name">Muhammad Muzammil</span>.</h1>
+          <p class="hero__headline" id="hero-headline">Building Powerful Mobile Experiences with React Native.</p>
+          <p class="hero__desc" id="hero-description">
+            I'm a React Native Developer with 5 years of experience building scalable and user-friendly Android and iOS applications. I transform ideas into reliable digital products through clean code, modern technologies, and seamless integrations.
+          </p>
+          <div class="hero__meta">
+            <span class="meta-chip" id="hero-location">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Karachi, Pakistan
+            </span>
+            <span class="meta-chip"><strong id="hero-years">5</strong>&nbsp;Years Experience</span>
+            <span class="meta-chip" id="hero-title-chip">React Native Developer</span>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Hire Me</a>
+            <a class="btn btn--secondary" href="#projects">Explore My Work</a>
+            <a class="btn btn--ghost" id="hero-cv" href="assets/resume/Muhammad-Muzammil-CV.pdf" download>
+              Download CV
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+            </a>
+          </div>
+          <div class="hero__social" id="hero-social" aria-label="Social links"></div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__frame">
+            <img
+              class="hero__photo"
+              id="hero-photo"
+              src="assets/images/profile.jpg"
+              alt="Portrait of Muhammad Muzammil, React Native Developer"
+              width="480"
+              height="500"
+            />
+            <div class="hero__badge">
+              <div class="hero__badge-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+              </div>
+              <div>
+                <strong>React Native</strong>
+                <span>Android &amp; iOS apps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">About</p>
+          <h2 class="section__title">About Me</h2>
+          <p class="section__subtitle" id="about-subheading">Turning Ideas Into Meaningful Digital Experiences.</p>
+        </header>
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <img id="about-image" src="assets/images/about.jpg" alt="Muhammad Muzammil working on mobile development" width="640" height="800" loading="lazy" />
+            <div class="about__glow" aria-hidden="true"></div>
+          </div>
+          <div class="about__content reveal">
+            <div id="about-text"></div>
+            <div class="about__highlights">
+              <div class="about__stat">
+                <strong id="about-years">5+</strong>
+                <span>Years Experience</span>
+              </div>
+              <div class="about__stat">
+                <strong id="about-projects">6+</strong>
+                <span>Published Apps</span>
+              </div>
+              <div class="about__stat">
+                <strong>RN</strong>
+                <span>Cross-Platform</span>
+              </div>
+            </div>
+            <div class="about__actions">
+              <a class="btn btn--primary" id="about-cv" href="assets/resume/Muhammad-Muzammil-CV.pdf" download>Download CV</a>
+              <a class="btn btn--secondary" href="#contact">Let's Talk</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Expertise</p>
+          <h2 class="section__title">Technical Skills</h2>
+          <p class="section__subtitle">Technologies I use to design, build, and ship reliable mobile products.</p>
+        </header>
+        <div class="skills__grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Freelance Services</p>
+          <h2 class="section__title">How I Can Help Your Business</h2>
+          <p class="section__subtitle">From idea to launch — React Native development, integrations, and ongoing support.</p>
+        </header>
+        <div class="services__grid" id="services-grid"></div>
+        <div class="services__cta reveal">
+          <h3>Have an Idea? Let's Build Something Amazing Together.</h3>
+          <a class="btn btn--primary" href="#contact">Start a Project</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Portfolio</p>
+          <h2 class="section__title">Featured Projects</h2>
+          <p class="section__subtitle">Selected mobile applications delivered for real products and published on Google Play.</p>
+        </header>
+        <div class="filters" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+        <div class="projects__grid" id="projects-grid"></div>
+        <p class="projects__empty" id="projects-empty">No projects in this category yet.</p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Career</p>
+          <h2 class="section__title">Professional Experience</h2>
+          <p class="section__subtitle">Roles and growth across mobile product teams.</p>
+        </header>
+        <div class="timeline" id="experience-timeline"></div>
+        <div class="education-note reveal" id="education-note"></div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Workflow</p>
+          <h2 class="section__title">How I Work</h2>
+          <p class="section__subtitle">A clear, collaborative process from discovery to delivery.</p>
+        </header>
+        <div class="process__grid" id="process-grid"></div>
+      </div>
+    </section>
+
+    <!-- WHY HIRE -->
+    <section class="section section--alt" id="why-hire">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Value</p>
+          <h2 class="section__title">Why Hire Me</h2>
+          <p class="section__subtitle">What you can expect when we work together.</p>
+        </header>
+        <div class="why__grid" id="why-grid"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Social Proof</p>
+          <h2 class="section__title">Testimonials</h2>
+          <p class="section__subtitle">Feedback from clients and collaborators.</p>
+        </header>
+        <div id="testimonials-wrap"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <header class="section__header reveal">
+          <p class="section__eyebrow">Contact</p>
+          <h2 class="section__title">Let's Discuss Your Next Project.</h2>
+          <p class="section__subtitle">
+            Have an app idea or looking for an experienced React Native Developer? Tell me about your project, and let's discuss how we can bring it to life.
+          </p>
+        </header>
+
+        <div class="contact__grid">
+          <aside class="contact__panel reveal">
+            <h3>Direct Contact</h3>
+            <p>Prefer messaging me directly? Reach out on any of these channels.</p>
+            <div class="contact__list" id="contact-list"></div>
+            <a class="btn btn--primary btn--full" id="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer">
+              WhatsApp Inquiry
+            </a>
+            <a class="btn btn--secondary btn--full" id="contact-cv" href="assets/resume/Muhammad-Muzammil-CV.pdf" download style="margin-top:0.75rem">
+              Download CV
+            </a>
+          </aside>
+
+          <div class="contact__form-wrap reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-row form-row--2">
+                <div class="form-field">
+                  <label for="fullName">Full Name</label>
+                  <input id="fullName" name="fullName" type="text" autocomplete="name" required placeholder="Your name" />
+                  <p class="field-error" data-error-for="fullName">Please enter your full name.</p>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email Address</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+                  <p class="field-error" data-error-for="email">Please enter a valid email address.</p>
+                </div>
+              </div>
+              <div class="form-row form-row--2">
+                <div class="form-field">
+                  <label for="projectType">Project Type</label>
+                  <select id="projectType" name="projectType" required>
+                    <option value="">Select a project type</option>
+                    <option value="New React Native App">New React Native App</option>
+                    <option value="Existing App Enhancement">Existing App Enhancement</option>
+                    <option value="Firebase / API Integration">Firebase / API Integration</option>
+                    <option value="Payments / Subscriptions">Payments / Subscriptions</option>
+                    <option value="Bug Fixing / Maintenance">Bug Fixing / Maintenance</option>
+                    <option value="Full-time Opportunity">Full-time Opportunity</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field-error" data-error-for="projectType">Please select a project type.</p>
+                </div>
+                <div class="form-field">
+                  <label for="budget">Estimated Budget <span class="optional">(optional)</span></label>
+                  <select id="budget" name="budget">
+                    <option value="">Prefer not to say</option>
+                    <option value="Under $1,000">Under $1,000</option>
+                    <option value="$1,000 – $3,000">$1,000 – $3,000</option>
+                    <option value="$3,000 – $7,000">$3,000 – $7,000</option>
+                    <option value="$7,000+">$7,000+</option>
+                    <option value="Full-time / Salary">Full-time / Salary</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="message">Message</label>
+                  <textarea id="message" name="message" required placeholder="Share a short overview of your project, timeline, and goals."></textarea>
+                  <p class="field-error" data-error-for="message">Please share a short project message (at least 20 characters).</p>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn--primary" id="form-submit" type="submit">Send Message</button>
+              </div>
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand" id="footer-name">Muhammad Muzammil</p>
+          <p class="footer__role" id="footer-title">React Native Developer</p>
+          <p class="footer__tagline" id="footer-tagline">Designed &amp; Built with passion by Muhammad Muzammil.</p>
+          <div class="footer__social" id="footer-social"></div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer__links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Get in Touch</h4>
+          <div class="footer__contact" id="footer-contact"></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="copyright-year"></span> Muhammad Muzammil. All rights reserved.</p>
+        <p id="footer-built">Designed &amp; Built with passion by Muhammad Muzammil.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project detail modal -->
+  <div class="modal" id="project-modal" hidden aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close project details">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+  </button>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
